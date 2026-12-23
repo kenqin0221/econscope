@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EconScope local data (DuckDB cache)
+data/
+*.duckdb
+*.duckdb.wal
